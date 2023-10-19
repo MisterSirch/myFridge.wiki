@@ -1,6 +1,6 @@
 # Tool Registration and Configuration Guide
 
-This wiki consists of lists of software development tools that will be used to develop this project and how to register and configure it. These tools include a Source Code Repository, a Cloud platform for App Deployment, a Development Framework (Both Frontend and Backend), and Software Tools and Libraries.
+This wiki consists of lists of software development tools that I will be used to develop this project and how to register and configure it. These tools include a Source Code Repository, a Cloud platform for App Deployment, a Development Framework (Both Frontend and Backend), and Software Tools and Libraries.
 
 ### Tables of Content
 
